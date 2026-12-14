@@ -1,0 +1,141 @@
+/* Как мы работаем — четыре этапа как четыре контакта полного затмения (js/process.js, js/eclipse.js). */
+.proc{position:relative;background:var(--paper)}
+.js .proc{height:460lvh}
+/* финал наезжает на последний экран сцены (js/finale.js): раздел длиннее на экран, финал поднят на экран */
+.js:not(.rm) .proc{height:700lvh}
+.js:not(.rm) .proc + .contact{margin-top:-100lvh}
+.pr-stage::after{content:'';position:absolute;inset:0;z-index:3;background:#0d1120;opacity:var(--shade,0);pointer-events:none}
+.ct-arc{position:fixed;left:0;top:0;width:100%;height:100%;z-index:4;pointer-events:none;overflow:visible;opacity:0;fill:none;stroke:url(#ct-arc-g);stroke-linecap:round}
+.ct-arc-w{stroke-width:70px;stroke-opacity:.14}
+.ct-arc-m{stroke-width:18px;stroke-opacity:.38}
+.ct-arc-c{stroke-width:2.5px}
+.pr-stage{
+  --fg:var(--ink);--dim:color-mix(in srgb,#666763,var(--fg) calc(var(--dusk,0)*100%));--nw:clamp(44px,4vw,66px);
+  position:sticky;top:0;height:100svh;overflow:hidden;isolation:isolate;
+  display:grid;grid-template-columns:minmax(300px,34vw) minmax(0,1fr);column-gap:1vw;
+  padding:12svh var(--pad) 6svh;
+  background:var(--sky,var(--paper));color:var(--fg);
+  transition:color .14s;
+}
+.pr-stage.is-night{--fg:#eceff4;--dim:color-mix(in srgb,#a6afc3,white calc(var(--dusk,0)*100%))}
+.pr-gl,.pr-chart{position:absolute;left:0;top:0;width:100%;height:100%;display:block;pointer-events:none}
+.pr-chart{mix-blend-mode:difference;overflow:visible}
+.pr-copy{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:space-between;gap:5svh;min-height:0}
+.pr-fig{position:relative;min-height:0}
+
+.pr-h{
+  margin:0;max-width:5.2em;
+  font:400 min(4.7vw,8.2svh)/.98 'Bodoni Moda',serif;letter-spacing:-.04em;
+}
+.pr-steps{position:relative;margin:0;padding:0;list-style:none}
+/* ход этапа: черта под названием растёт с прокруткой (--k из js/process.js) */
+.pr-b{position:relative}
+.pr-pg{position:absolute;left:var(--nw);right:0;bottom:0;height:1px;background:currentColor;opacity:.28;transform-origin:0 50%;transform:scaleX(var(--k,0));pointer-events:none}
+.pr-b[aria-expanded=true] .pr-pg{opacity:.6}
+/* знак фазы у активного номера: диск Солнца, Луна (цвета неба) сдвинута на --mx, по краю тонкое кольцо */
+.pr-mark{position:absolute;left:calc(var(--pad) * -.62);top:0;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--fg);color:var(--fg);overflow:hidden;pointer-events:none;will-change:transform;transition:background-color .4s}
+.pr-mark::after{content:'';position:absolute;inset:0;border-radius:50%;background:var(--sky,var(--paper));transform:translateX(var(--mx,9px))}
+.pr-mark::before{content:'';position:absolute;inset:0;z-index:1;border-radius:50%;box-shadow:inset 0 0 0 1px currentColor;opacity:.7}
+.rm .pr-mark{display:none}
+/* орбиты полной фазы */
+.pr-orbits{stroke-width:1;opacity:0}
+.pr-orbits path{stroke-dasharray:1 1;stroke-dashoffset:1;opacity:.55}
+.pr-orbits circle{opacity:0}
+.pr-b{
+  display:flex;align-items:baseline;width:100%;margin:0;padding:.75svh 0;
+  border:0;background:none;color:var(--dim);cursor:pointer;text-align:left;
+  font:400 min(3.5vw,5.8svh)/1.08 'Bodoni Moda',serif;letter-spacing:-.03em;
+  transition:color .14s;
+}
+.pr-n{flex:none;width:var(--nw);font-size:.6em;letter-spacing:.02em}
+.pr-b:hover,.pr-b[aria-expanded=true]{color:var(--fg)}
+.pr-d{
+  display:grid;grid-template-rows:0fr;visibility:hidden;
+  transition:grid-template-rows .6s var(--ease),visibility 0s .6s;
+}
+.pr-d p{
+  min-height:0;overflow:hidden;padding-left:var(--nw);
+  font-size:clamp(16px,1.3vw,21px);line-height:1.5;max-width:calc(var(--nw) + 30ch);text-wrap:pretty;
+}
+.pr-d p::after{content:"";display:block;height:2.2svh}
+.pr-b[aria-expanded=true] + .pr-d{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .6s var(--ease),visibility 0s}
+html:not(.js) .pr-d{grid-template-rows:1fr;visibility:visible}
+
+/* схема: линии и подписи */
+.pr-lines{stroke-width:1}
+.pr-path{opacity:.5}
+.pr-ticks{opacity:.7}
+.pr-ghost{opacity:.7;stroke-dasharray:2 4}
+.pr-sunline circle{opacity:.9}
+.pr-labels text{
+  font-family:'Bodoni Moda',serif;letter-spacing:.02em;
+  text-anchor:middle;dominant-baseline:middle;opacity:.4;transition:opacity .4s;
+}
+.pr-labels text.on{opacity:1}
+
+/* Телефон и узкие окна: заголовок, под ним схема, внизу этапы */
+@media (max-aspect-ratio:1/1){
+  .pr-stage{
+    --nw:clamp(30px,8.4vw,44px);
+    grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;row-gap:1.5svh;
+    padding:calc(var(--pad) + 60px) var(--pad) 4.5svh;
+  }
+  .pr-copy{display:contents}
+  .pr-h{grid-row:1;position:relative;z-index:2;max-width:none;font-size:min(9.4vw,5.4svh)}
+  .pr-fig{grid-row:2}
+  .pr-steps{grid-row:3;position:relative;z-index:2}
+  .pr-b{font-size:min(8.6vw,4.4svh);padding:.5svh 0}
+  .pr-d p{font-size:clamp(15px,4.1vw,18px);line-height:1.45;max-width:none}
+  .pr-d p::after{height:1.2svh}
+}
+/* Низкие горизонтальные экраны */
+@media (max-height:560px) and (min-aspect-ratio:1/1){
+  .pr-stage{padding:calc(var(--pad) + 44px) var(--pad) 4svh}
+  .pr-h{font-size:8svh}
+  .pr-b{font-size:6.4svh;padding:.3svh 0}
+  .pr-d p{font-size:14px;line-height:1.4}
+}
+
+/* Меньше движения: неподвижная полная фаза, все этапы раскрыты */
+.rm .proc{height:auto}
+.rm .pr-stage{position:relative;height:auto;min-height:100svh;transition:none}
+.rm .pr-d{transition:none}
+.rm .pr-copy{gap:7svh}
+@media (max-aspect-ratio:1/1){
+  .rm .pr-fig{min-height:46svh}
+}
+
+.pr-constellation{position:absolute;top:0;left:0;pointer-events:none;transform-origin:center}
+.pr-b:focus-visible{outline:1px solid currentColor;outline-offset:3px}
+
+.pr-stage.is-night::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:1;
+  background:linear-gradient(90deg,rgba(4,8,19,.48) 0%,rgba(4,8,19,.3) 26%,transparent 47%)}
+@media (max-aspect-ratio:1/1){
+  .pr-stage.is-night::before{background:linear-gradient(transparent 46%,rgba(4,8,19,.42) 72%)}
+}
+
+.pr-stage.is-night{background:#04060c}
+.pr-stage.is-night .pr-copy{opacity:calc(1 - .52 * var(--quiet,0))}
+@media(max-aspect-ratio:1/1){
+  .pr-stage.is-night .pr-h,.pr-stage.is-night .pr-steps{opacity:calc(1 - .4 * var(--quiet,0))}
+}
+
+/* ===== 03:00 (js/process.js) ===== */
+/* таймкод ночи: моноширинные табличные цифры, в правом нижнем углу сцены */
+.pr-time{position:absolute;right:var(--pad);bottom:calc(var(--pad) * .9);z-index:4;margin:0;
+  font-size:12px;letter-spacing:.08em;color:var(--fg);opacity:0;pointer-events:none;transition:color .14s}
+.pr-time::before{content:'AM';margin-right:.9em;opacity:.45;letter-spacing:.12em}
+/* тишина перед взрывом: меню и текст раздела уходят, остаются ночь, точка и слоган */
+.nav{transition:transform .7s var(--ease),opacity var(--t-2) var(--ease)}
+.is-hush .nav{opacity:0;pointer-events:none}
+.pr-copy{transition:opacity var(--t-2) var(--ease)}
+.is-hush .pr-stage .pr-copy{opacity:0}
+.pr-hush{position:absolute;left:0;top:0;z-index:4;margin:0;display:flex;align-items:baseline;white-space:nowrap;pointer-events:none;
+  color:#eef2fb;font:400 clamp(22px,2.3vw,40px)/1 'Golos Text',sans-serif;letter-spacing:-.01em;will-change:transform;opacity:0}
+.pr-hush .sl-f{font:italic 400 1.24em/1 'Bodoni Moda',serif}
+.pr-hush .ph-s{display:inline-block;margin:0 .02em}
+.pr-hush .am-star{width:.8em;height:.8em;vertical-align:-.02em;animation:am-turn 24s linear infinite,pr-breathe 3.2s var(--ease-io) infinite;
+  filter:drop-shadow(0 0 6px rgba(190,215,255,.75))}
+.pr-hush .am-star .s-irid{animation-duration:4.6s}
+@keyframes pr-breathe{50%{scale:1.16}}
+@media (max-aspect-ratio:1/1){.pr-hush{font-size:clamp(16px,4.6vw,24px)}}

@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+    <script src="../../js/preview-guest.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Versana — корпусная мебель на заказ в Нижнем Новгороде</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&family=GFS+Didot&family=IBM+Plex+Mono&display=swap">
+<script>
+(function(){var d=document.documentElement;if(location.hash!=='#preview'&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('pre-on');setTimeout(function(){d.classList.remove('pre-on')},5000);}})();
+</script>
+<style>
+/* VOICE investor showpiece: hushed, exact, cinematic; a treatise that moves
+   IDEA a Greek geometry folio projected like a film reel: plates, constructions, one living figure
+   PICTURE a 3D ink figure that morphs through four mathematical forms as you scroll, plus printed plates
+   COLOUR black and warm white, graphite ink, one sage accent reserved for Greek letters
+   TYPE Instrument Serif display + Inter light text + GFS Didot for Greek + IBM Plex Mono for plate labels
+   LAYOUT giant wordmark, pinned reel, editorial halves, horizontal track, case panels; phones stack */
+:root{--blk:#0B0B0A;--pap:#F5F4F0;--plate:#ECEBE7;--ink:#141412;--mute:#5E5D57;--mute2:#9C9A92;--line:#DAD8D2;--line2:#2B2B28;--acc:#2D563F;--acc2:#A9C9B3;--g:max(3.2vw,16px);color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--blk)}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;background:var(--pap);color:var(--ink);font:400 17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+p{margin:0}
+h1,h2,h3{margin:0;font-weight:400}
+.dark{background:var(--blk);color:var(--pap)}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+.gr{font-family:"GFS Didot",Georgia,serif}
+.mono{font:400 12.5px/1.4 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.02em}
+.wrap{padding-inline:var(--g)}
+.ul{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
+.ul:hover{text-decoration-thickness:2px}
+.lt{font:300 clamp(20px,1.7vw,30px)/1.3 Inter,system-ui,sans-serif;letter-spacing:-.012em}
+.wm{display:inline-block;overflow:hidden;vertical-align:top;padding:.1em .04em .16em;margin:-.1em -.04em -.16em}
+.wi{display:inline-block;will-change:transform}
+.hl{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .55s cubic-bezier(.2,.7,.2,1);text-decoration:none}
+.hl:hover{background-size:100% 1px}
+
+/* preloader + cursor */
+.pre{display:none;position:fixed;inset:0;z-index:100;background:var(--blk);color:var(--pap);flex-direction:column;justify-content:space-between;padding:22px var(--g) clamp(20px,3vw,44px)}
+html.pre-on .pre{display:flex}
+.pre .top{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.pre .gr{font-size:24px}
+.pre .pn{font:400 clamp(120px,24vw,440px)/.8 "Instrument Serif",Georgia,serif}
+.pre .bar{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--pap)}
+.cur{display:none;position:fixed;left:0;top:0;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#fff;mix-blend-mode:difference;pointer-events:none;z-index:70;transition:width .3s,height .3s,margin .3s}
+.cur.big{width:64px;height:64px;margin:-32px 0 0 -32px}
+@media(pointer:fine){html.motion .cur{display:block}}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:60;display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:16px;padding:18px var(--g);color:#fff;mix-blend-mode:difference;font-size:15px}
+.nav a{text-decoration:none;color:#fff}
+.bx{display:grid;justify-self:start}
+.bx>*{grid-area:1/1;transition:opacity .5s,transform .5s;padding-block:8px}
+.logo{font:400 28px/1 "Instrument Serif",Georgia,serif;opacity:0;transform:translateY(10px)}
+.nav.past .tag{opacity:0;transform:translateY(-10px)}
+.nav.past .logo{opacity:1;transform:none}
+.links{display:flex;flex-wrap:wrap;gap:0 14px}
+.links a{padding-block:8px}
+.links a.on{opacity:.5}
+.talk{padding-block:8px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding-top:82px;padding-bottom:clamp(20px,3vw,44px);overflow:hidden}
+.constr{position:absolute;inset:0;width:100%;height:100%;color:#fff;opacity:.17;pointer-events:none}
+.constr path,.constr circle,.constr rect{fill:none;stroke:currentColor;stroke-width:1;vector-effect:non-scaling-stroke}
+.constr .dl{stroke-dasharray:1;stroke-dashoffset:0}
+.constr text{font:400 13px "IBM Plex Mono",monospace;fill:currentColor;stroke:none}
+.word{position:relative;font:400 30vw/.8 "Instrument Serif",Georgia,serif;letter-spacing:-.02em;white-space:nowrap}
+.wl{display:inline-block;overflow:hidden;padding:.12em .03em .06em;margin:-.12em -.03em -.06em}
+.ch{display:inline-block}
+.hfoot{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;align-items:end;font-size:clamp(15px,1.2vw,21px);line-height:1.22}
+.hfoot p:nth-child(1){grid-column:1/4}
+.hfoot p:nth-child(2){grid-column:4/8}
+.down{grid-column:12;justify-self:end;text-decoration:none;font-size:22px;padding:8px}
+
+/* reel */
+.reel{background:var(--blk)}
+.stage{position:relative;min-height:100vh}
+.frame{position:relative;min-height:100vh;background:var(--plate);color:var(--ink);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding-top:58vh}
+html.motion .stage{height:100vh;min-height:560px;overflow:hidden}
+html.motion .frame{position:absolute;inset:0;min-height:0;padding:0;display:block}
+#morph{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hud{position:absolute;inset:0;pointer-events:none;color:var(--mute)}
+.hud>span{position:absolute}
+.hud .tl{top:84px;left:var(--g)}
+.hud .tr{top:84px;right:var(--g);text-align:right}
+.hud .bl{bottom:22px;left:var(--g)}
+.hud .br{bottom:18px;right:var(--g)}
+.hud .br b{font:400 18px "GFS Didot",Georgia,serif;opacity:.3;margin-left:12px}
+.hud .br b.on{opacity:1;color:var(--acc)}
+.rtitle{display:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;pointer-events:none}
+.rtitle .serif{display:block;font-size:clamp(56px,9vw,170px);line-height:.9;white-space:nowrap}
+@media(max-width:800px){.rtitle{width:84%}.rtitle .serif{font-size:clamp(44px,13vw,100px);white-space:normal}}
+.rtitle .mono{display:block;margin-top:14px;color:var(--mute)}
+html.motion .rtitle{display:block}
+.panels{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding:0 var(--g) 70px}
+.pnl{display:flex;flex-direction:column;gap:10px}
+.pnl .gl{font-size:clamp(64px,7vw,128px);line-height:.9;color:var(--acc)}
+.pnl h2{font:400 clamp(38px,3.8vw,68px)/1 "Instrument Serif",Georgia,serif}
+.pnl p{color:var(--mute);max-width:30em;font-size:clamp(16px,1.15vw,19px)}
+html.motion .panels{position:absolute;left:var(--g);bottom:12vh;width:min(540px,40vw);padding:0;display:block}
+html.motion .pnl{position:absolute;left:0;bottom:0;width:100%;opacity:0;visibility:hidden}
+
+/* statement */
+.state{padding-block:clamp(100px,14vw,230px) clamp(60px,8vw,120px)}
+.big{font:300 clamp(32px,4.9vw,96px)/1.06 Inter,system-ui,sans-serif;letter-spacing:-.035em;text-indent:18%;max-width:19.5em}
+.big a{text-decoration-thickness:.04em}
+.srow{margin-top:clamp(70px,10vw,170px);border-top:1px solid var(--line2);padding-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.srow .r{display:flex;flex-direction:column;gap:1.1em;max-width:22em}
+
+/* philosophy + collage */
+.philo{padding-top:clamp(60px,8vw,120px)}
+.prow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;border-top:1px solid var(--line);padding:30px 0 clamp(60px,8vw,110px)}
+.prow h3{font:400 clamp(32px,3vw,56px)/1.02 "Instrument Serif",Georgia,serif;max-width:11em}
+.prow p{max-width:22em}
+.collage{position:relative;height:clamp(560px,110vh,1100px);margin:0 calc(var(--g)*2.4);background:#DCDAD4;overflow:hidden}
+.prints{position:absolute;inset:-18% -12%;transform:rotate(-11deg);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4vw;align-items:center;padding:0 10vw}
+.print{position:relative;aspect-ratio:3/4;background:var(--plate);box-shadow:0 50px 90px -40px rgba(20,18,12,.5)}
+.print canvas{position:absolute;inset:0;width:100%;height:100%}
+.print .cap{position:absolute;left:16px;right:16px;display:flex;justify-content:space-between;gap:8px;color:var(--mute)}
+.print .c1{top:14px}
+.print .c2{bottom:12px;border-top:1px solid var(--line);padding-top:8px}
+
+/* marquee */
+.marq{padding-block:clamp(80px,11vw,170px);overflow:hidden}
+.mtrack{display:flex;width:max-content;white-space:nowrap;font:italic 400 clamp(60px,8.5vw,160px)/1.1 "Instrument Serif",Georgia,serif}
+.mtrack span{padding-inline:.32em}
+.mtrack i{font:400 .45em/1 "GFS Didot",Georgia,serif;font-style:normal;color:var(--acc);vertical-align:.4em}
+
+/* glance */
+.glance{padding-block:clamp(40px,5vw,70px);overflow:hidden}
+.glance.pinx{height:100vh;padding-top:84px}
+.ghead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px}
+.ghead a{text-decoration:none}
+.track{display:flex;gap:clamp(16px,2vw,40px);margin-top:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}
+.pinx .track{overflow:visible;scroll-snap-type:none;width:max-content;padding-bottom:0}
+.card{flex:0 0 clamp(280px,31vw,600px);height:clamp(380px,64vh,760px);position:relative;scroll-snap-align:start;overflow:hidden;border-radius:4px;padding:clamp(22px,2.4vw,44px)}
+.card canvas{position:absolute;left:0;right:0;bottom:0;top:auto;width:100%;height:66%}
+.card .t{position:relative;font:300 clamp(24px,2.1vw,40px)/1.14 Inter,system-ui,sans-serif;letter-spacing:-.025em}
+.card .t span{display:block}
+.card .t span+span{opacity:.5}
+.card .f{position:absolute;left:clamp(22px,2.4vw,44px);right:clamp(22px,2.4vw,44px);bottom:clamp(18px,2vw,32px);display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.card .huge{font:400 clamp(140px,16vw,300px)/.8 "GFS Didot",Georgia,serif}
+.c-blk{background:#000;color:var(--pap)}
+.c-pap{background:var(--plate);color:var(--ink)}
+.c-gry{background:#E3E2DD;color:var(--ink)}
+.c-drk{background:#1A1A18;color:var(--pap)}
+
+/* method */
+.method{padding-block:clamp(100px,13vw,200px)}
+.mtitle{font:400 clamp(64px,10.5vw,210px)/.86 "Instrument Serif",Georgia,serif;letter-spacing:-.02em}
+.mlead{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;color:var(--mute2)}
+.mlead p{grid-column:2;max-width:22em}
+.circ{margin-top:clamp(60px,8vw,120px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.cfig{position:sticky;top:14vh}
+.cfig svg{width:min(100%,620px);height:auto;display:block}
+.cfig circle,.cfig path{fill:none;stroke:currentColor}
+.step{min-height:56vh;border-top:1px solid var(--line2);padding-top:22px;opacity:.32;transition:opacity .6s}
+.step.on{opacity:1}
+.step .n{font:400 46px/1 "GFS Didot",Georgia,serif;color:var(--acc2)}
+.step h3{font:400 clamp(42px,4.2vw,76px)/1 "Instrument Serif",Georgia,serif;margin:12px 0 12px}
+.step p{color:var(--mute2);max-width:24em;font-size:clamp(17px,1.3vw,22px);line-height:1.4}
+
+/* cases */
+.cases{padding-top:clamp(20px,3vw,40px)}
+.chead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line2);padding-top:16px}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.4vw,28px);margin-top:28px}
+.case{position:relative;height:clamp(600px,118vh,1240px);overflow:hidden;border-radius:4px;display:flex;align-items:center;justify-content:center}
+.case .bg{position:absolute;inset:-12% 0}
+.case-a .bg{background:repeating-linear-gradient(0deg,transparent 0 47px,rgba(255,255,255,.06) 47px 48px),repeating-linear-gradient(90deg,transparent 0 47px,rgba(255,255,255,.06) 47px 48px),#1B1A18}
+.case-b .bg{background:#E8E6E0}
+.case-b .bg svg{position:absolute;inset:0;width:100%;height:100%;color:#141412;opacity:.14}
+.case-b .bg svg *{fill:none;stroke:currentColor;stroke-width:1;vector-effect:non-scaling-stroke}
+.mock{position:relative;width:min(80%,560px);display:flex;flex-direction:column;gap:14px}
+.mlab{text-align:center;font-size:18px;color:var(--ink)}
+.case-a .mlab{color:var(--pap)}
+.shot img{height:auto}
+.shot{border-radius:6px;overflow:hidden;background:#fff;color:#222;box-shadow:0 40px 80px -30px rgba(0,0,0,.55);font-size:12px}
+.bar{display:flex;gap:6px;padding:11px 13px;border-bottom:1px solid #e6e0d5;background:#faf8f3}
+.bar i{width:9px;height:9px;border-radius:50%;background:#d9d0c1}
+.g-hero{background:linear-gradient(135deg,#6366f1,#a855f7);padding:54px 22px;text-align:center;color:#fff;font-family:Arial,sans-serif}
+.g-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:22px;font:700 13px Arial,sans-serif;text-align:center}
+.g-cards div{border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.1);padding:16px 8px}
+.g-cards b{display:block;width:32px;height:32px;border-radius:50%;background:#e0e7ff;margin:0 auto 10px}
+.g-cards s{display:block;height:6px;background:#eee;border-radius:3px;margin-top:9px;text-decoration:none}
+.b-site{background:#fbf7f0;padding:20px 24px 24px;color:#2a211a}
+.b-top{display:flex;justify-content:space-between;align-items:baseline;color:#5c564c}
+.b-main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px;align-items:end}
+.b-loaf{height:150px;border-radius:4px;background:#c9875e;display:grid;place-items:center}
+.b-menu div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #e2d7c6}
+.cnote{margin-top:18px;color:var(--mute2)}
+
+/* bench, roadmap, link */
+.bench{padding-block:clamp(100px,13vw,200px) clamp(60px,8vw,120px)}
+.bhead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:end;margin-bottom:clamp(40px,5vw,80px)}
+.h2{font:400 clamp(52px,6.4vw,120px)/.92 "Instrument Serif",Georgia,serif;letter-spacing:-.015em}
+.bhead p{color:var(--mute);max-width:22em}
+.mrow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;border-top:1px solid var(--line);padding-block:26px;align-items:baseline}
+.mrow h3{grid-column:1/6;font:400 clamp(30px,2.7vw,48px)/1 "Instrument Serif",Georgia,serif}
+.mrow p{grid-column:6/11;color:var(--mute);font-size:18px}
+.mrow .mono{grid-column:11/13;justify-self:end;color:var(--mute)}
+.bnote{margin-top:22px;color:var(--mute)}
+.road{padding-block:clamp(60px,8vw,120px)}
+.labs{margin-top:clamp(40px,5vw,80px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,40px)}
+.lab{border-top:1px solid var(--ink);padding-top:18px;display:flex;flex-direction:column;gap:12px}
+.lab+.lab{border-top-color:var(--line)}
+.lab .k{display:flex;justify-content:space-between;align-items:baseline;color:var(--mute)}
+.lab .rn{font:400 54px/1 "GFS Didot",Georgia,serif;color:var(--ink)}
+.lab h3{font:400 clamp(34px,3vw,54px)/1 "Instrument Serif",Georgia,serif}
+.lab p{color:var(--mute)}
+.know{padding-block:clamp(120px,16vw,280px);text-align:center}
+.know a{font:400 clamp(46px,8vw,160px)/1 "Instrument Serif",Georgia,serif;text-decoration:underline;text-decoration-thickness:.03em;text-underline-offset:.12em}
+.know a:hover{font-style:italic}
+
+/* footer */
+.foot{padding-top:clamp(70px,8vw,120px);overflow:hidden}
+.ftop{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.ftop h2{grid-column:1/7;font:300 clamp(40px,4.2vw,80px)/1.04 Inter,system-ui,sans-serif;letter-spacing:-.04em}
+.fl{grid-column:9/11;display:flex;flex-direction:column;font-size:20px}
+.fl2{grid-column:11/13;display:flex;flex-direction:column;font-size:20px}
+.fl a,.fl2 a{text-decoration:none;padding-block:3px}
+.fl2 span{padding-block:3px;color:var(--mute2)}
+.fform{grid-column:1/6;margin-top:clamp(30px,5vw,80px)}
+.fform label{display:block;font-size:18px;margin-bottom:6px}
+.fin{display:flex;border-bottom:1px solid currentColor}
+.fin input{flex:1;background:none;border:0;color:inherit;font:inherit;font-size:16px;padding:14px 0;outline:none}
+.fin input::placeholder{color:var(--mute2)}
+.fin button{background:none;border:0;color:inherit;font-size:22px;min-width:44px;min-height:44px;cursor:pointer}
+.fmsg{min-height:1.5em;margin-top:10px;font-size:14px;color:var(--mute2)}
+.fword{font:400 30vw/.8 "Instrument Serif",Georgia,serif;letter-spacing:-.02em;white-space:nowrap;margin-top:clamp(50px,7vw,120px)}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:18px 24px;font-size:13px;color:var(--mute2)}
+
+@media(max-width:800px){
+.nav{grid-template-columns:1fr auto}
+.links{display:none}
+.hfoot p:nth-child(1){grid-column:1/7}
+.hfoot p:nth-child(2){grid-column:7/12}
+.srow,.prow,.mlead,.circ,.bhead,.cgrid{grid-template-columns:minmax(0,1fr)}
+.mlead p{grid-column:1}
+.big{text-indent:0}
+.cfig{position:relative;top:0;max-width:420px}
+.step{min-height:0;opacity:1;padding-bottom:30px}
+.mrow h3,.mrow p,.mrow .mono{grid-column:1/-1;justify-self:start}
+.labs{grid-template-columns:minmax(0,1fr)}
+.ftop h2,.fform,.fl,.fl2{grid-column:1/-1}
+.panels{grid-template-columns:repeat(2,minmax(0,1fr))}
+html.motion .panels{width:auto;right:var(--g);bottom:9vh}
+.hud .tl,.hud .tr{top:74px}
+.hud .tr{display:none}
+.case{height:auto;padding:70px 14px}
+.collage{margin:0}
+.b-main{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){.step{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="pre" id="pre" aria-hidden="true">
+<div class="top"><span class="gr">versana</span><span class="mono">мебель на заказ с 2015 года</span></div>
+<span class="pn" id="pn">0</span>
+<span class="bar" id="pbar"></span>
+</div>
+<div class="cur" id="cur" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+<a class="bx" href="#top" aria-label="Versana, наверх"><span class="tag">Корпусная мебель на заказ</span><span class="logo">versana</span></a>
+<nav class="links" aria-label="Разделы"><a class="hl on" href="#top">Главная</a><a class="hl" href="#elements">Мебель</a><a class="hl" href="#method">Этапы</a><a class="hl" href="#bench">Условия</a><a class="hl" href="#contact">Контакты</a></nav>
+<a class="talk hl" href="https://vk.ru/app5619682_-167541208#719038">Расчёт цены ↗</a>
+</header>
+
+<main>
+<section class="hero dark wrap" id="top">
+<svg class="constr" viewBox="0 0 1618 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect class="dl" pathLength="1" x="0.5" y="0.5" width="1617" height="999"/>
+<circle class="dl" pathLength="1" cx="500" cy="500" r="500"/>
+<circle class="dl" pathLength="1" cx="1000" cy="1000" r="1000"/>
+<path class="dl" pathLength="1" d="M0 0L1000 1000M0 1000L1000 0M0 0L1618 1000"/>
+<path class="dl" pathLength="1" d="M1000 0V1000M1000 618H1618M1236 618V1000M1000 764H1236M1146 618V764M1146 708H1236"/>
+<path class="dl" pathLength="1" d="M0 1000A1000 1000 0 0 1 1000 0A618 618 0 0 1 1618 618A382 382 0 0 1 1236 1000A236 236 0 0 1 1000 764A146 146 0 0 1 1146 618A90 90 0 0 1 1236 708"/>
+<text x="1012" y="606">φ = 1.6180339…</text>
+</svg>
+<h1 class="word fit" id="word" aria-label="Versana"><span class="wl" aria-hidden="true"><span class="ch">v</span><span class="ch">e</span><span class="ch">r</span><span class="ch">s</span><span class="ch">a</span><span class="ch">n</span><span class="ch">a</span></span></h1>
+<div class="hfoot">
+<p>Кухни, шкафы,<br>гардеробные</p>
+<p>Детские<br>и гостиные</p>
+<a class="down" href="#elements" aria-label="Перейти к мебели">↓</a>
+</div>
+</section>
+
+<section class="reel" id="elements" aria-label="Виды мебели">
+<div class="stage" id="stage">
+<div class="frame" id="frame">
+<canvas id="morph" aria-hidden="true"></canvas>
+<div class="hud mono" aria-hidden="true">
+<span class="tl" id="hudName">Лист I · трилистник (2, 3)</span>
+<span class="tr">θ <span id="hudT">0.00</span> rad · φ <span id="hudP">0.42</span> rad</span>
+<span class="bl">versana / мебель</span>
+<span class="br"><b class="on">α</b><b>β</b><b>γ</b><b>δ</b></span>
+</div>
+<div class="rtitle" id="rtitle"><span class="serif">Мебель</span><span class="mono">по вашим размерам</span></div>
+<div class="panels" id="panels">
+<article class="pnl"><span class="gl gr" aria-hidden="true">α</span><h2>Кухни</h2><p>Планируем рабочую зону с учётом того, где вы готовите, храните посуду и ставите технику.</p></article>
+<article class="pnl"><span class="gl gr" aria-hidden="true">β</span><h2>Шкафы</h2><p>Подбираем глубину полок, высоту штанг и число ящиков для вашего шкафа или гардеробной.</p></article>
+<article class="pnl"><span class="gl gr" aria-hidden="true">γ</span><h2>Детские</h2><p>Объединяем стол, книжные полки и шкаф так, чтобы в комнате осталось место для игр.</p></article>
+<article class="pnl"><span class="gl gr" aria-hidden="true">δ</span><h2>Гостиные</h2><p>Проектируем тумбы, шкафы и витрины по размерам комнаты. Подбираем открытые и закрытые секции.</p></article>
+</div>
+</div>
+</div>
+</section>
+
+<section class="dark state wrap" id="idea">
+<p class="big" id="big">С 2015 года Versana производит корпусную мебель на заказ в Нижнем Новгороде и области. Делаем кухни, шкафы, гардеробные, детские и гостиные по вашим размерам. <a class="ul" href="#method">Как мы работаем.</a></p>
+<div class="srow lt">
+<p>Собственное производство</p>
+<div class="r"><p>Начинаем с замера и разговора о том, как вы пользуетесь комнатой. Где удобнее открыть шкаф? Что должно быть под рукой?</p><p>По вашим ответам и размерам помещения готовим дизайн-проект.</p><a class="ul" href="#elements">Наша мебель ↗</a></div>
+</div>
+</section>
+
+<section class="philo wrap">
+<div class="prow lt"><h3>Всё на своём месте.</h3><p>На кухне планируем ящики для посуды рядом с плитой. В гардеробной подбираем высоту штанг под длину одежды, а в детской размещаем полки так, чтобы ребёнок сам доставал книги.</p></div>
+<div class="prow lt"><h3>От пола до потолка.</h3><p>На замере отмечаем ниши, выступы и перепады высоты. По этим размерам проектируем корпус и фасады, проверяем, как будут открываться дверцы.</p></div>
+</section>
+<div class="collage" aria-hidden="true">
+<div class="prints">
+<div class="print"><canvas data-plate="guilloche" data-ink="#141412"></canvas><div class="cap c1 mono"><span>Лист I</span><span>гипотрохоиды</span></div><div class="cap c2 mono"><span>R 5 · r 3 · d 4.4</span><span>7 оборотов</span></div></div>
+<div class="print"><canvas data-plate="flow" data-ink="#141412"></canvas><div class="cap c1 mono"><span>Лист IV</span><span>линии тока</span></div><div class="cap c2 mono"><span>dx/dt = F(x)</span><span>260 линий</span></div></div>
+<div class="print"><canvas data-plate="waves" data-ink="#141412"></canvas><div class="cap c1 mono"><span>Лист III</span><span>интерференция</span></div><div class="cap c2 mono"><span>Δ = d · sin θ</span><span>два источника</span></div></div>
+</div>
+</div>
+
+<section class="marq" aria-label="Детали">
+<div class="mtrack" id="mtrack"><span>Пропорции <i>α</i></span><span>Ритм <i>β</i></span><span>Форма <i>γ</i></span><span>Контраст <i>δ</i></span><span>Свет <i>ε</i></span><span>Фактура <i>ζ</i></span><span>Цвет <i>η</i></span><span>Гармония <i>θ</i></span><span aria-hidden="true">Пропорции <i>α</i></span><span aria-hidden="true">Ритм <i>β</i></span><span aria-hidden="true">Форма <i>γ</i></span><span aria-hidden="true">Контраст <i>δ</i></span><span aria-hidden="true">Свет <i>ε</i></span><span aria-hidden="true">Фактура <i>ζ</i></span><span aria-hidden="true">Цвет <i>η</i></span><span aria-hidden="true">Гармония <i>θ</i></span></div>
+</section>
+
+<section class="glance" id="glance">
+<div class="wrap"><div class="ghead lt"><h2 class="lt">Почему выбирают Versana</h2><a class="hl" href="#contact">Обсудить проект ↗</a></div></div>
+<div class="track wrap" id="track">
+<article class="card c-blk"><p class="t"><span>Свой цех.</span><span>Весь цикл</span><span>производства</span><span>мебели.</span></p><div class="f"><span class="mono">Versana · с 2015 года</span><span class="huge gr" aria-hidden="true">α</span></div></article>
+<article class="card c-pap"><canvas data-plate="guilloche" data-ink="#141412" aria-hidden="true"></canvas><p class="t"><span>По договору.</span><span>Фиксируем</span><span>стоимость</span><span>и сроки.</span></p><div class="f mono"><span>Лист I</span><span>гипотрохоиды</span></div></article>
+<article class="card c-drk"><canvas data-plate="waves" data-ink="#F5F4EF" aria-hidden="true"></canvas><p class="t"><span>До пяти лет</span><span>гарантии.</span><span>Поможем и</span><span>после неё.</span></p><div class="f mono"><span>Лист III</span><span>интерференция</span></div></article>
+<article class="card c-gry"><canvas data-plate="lorenz" data-ink="#141412" aria-hidden="true"></canvas><p class="t"><span>Точный срок.</span><span>Согласуем</span><span>дату монтажа</span><span>заранее.</span></p><div class="f mono"><span>Лист II</span><span>σ 10 · ρ 28 · β 8/3</span></div></article>
+<article class="card c-blk"><canvas data-plate="flow" data-ink="#F5F4EF" aria-hidden="true"></canvas><p class="t"><span>Честная цена.</span><span>Рассчитаем</span><span>стоимость</span><span>до заказа.</span></p><div class="f mono"><span>Лист IV</span><span>линии тока</span></div></article>
+<article class="card c-pap"><p class="t"><span>В подарок.</span><span>Замер, проект</span><span>и расчёт</span><span>стоимости.</span></p><div class="f"><span class="mono">для вашего дома</span><span class="huge gr" aria-hidden="true">ω</span></div></article>
+</div>
+</section>
+
+<section class="dark method wrap" id="method">
+<h2 class="mtitle">Этапы<br>работы</h2>
+<div class="mlead lt"><p>От первой встречи до установки мебели с вами работает команда Versana.</p></div>
+<div class="circ">
+<div class="cfig">
+<svg id="circ" viewBox="0 0 440 440" role="img" aria-label="Этапы работы">
+<circle cx="220" cy="220" r="150" stroke-width="1" opacity=".35"/>
+<circle cx="220" cy="220" r="190" stroke-width="1" opacity=".12"/>
+<circle cx="220" cy="220" r="92" stroke-width="1" opacity=".12"/>
+<path d="M220 10V430M10 220H430" stroke-width="1" opacity=".12"/>
+<path id="arc" d="" stroke-width="2" style="stroke:#A9C9B3"/>
+<g id="stations"></g>
+<circle id="tok" r="9" cx="220" cy="70" style="fill:#A9C9B3;stroke:none"/>
+<text x="220" y="228" text-anchor="middle" font-family="GFS Didot, Georgia, serif" font-size="26" fill="currentColor" opacity=".55">versana</text>
+</svg>
+</div>
+<div class="steps">
+<div class="step on"><span class="n">I</span><h3>Замер</h3><p>Обсуждаем ваши пожелания и снимаем размеры помещения.</p></div>
+<div class="step"><span class="n">II</span><h3>Проект</h3><p>Показываем, как будет выглядеть мебель. Согласуем материалы, наполнение и стоимость.</p></div>
+<div class="step"><span class="n">III</span><h3>Договор</h3><p>Закрепляем в договоре проект, цену и сроки установки. Изготавливаем мебель на своём производстве.</p></div>
+<div class="step"><span class="n">IV</span><h3>Монтаж</h3><p>Устанавливаем мебель в согласованный день. Вместе с вами проверяем фасады, ящики и фурнитуру.</p></div>
+</div>
+</div>
+</section>
+
+<section class="dark cases wrap" aria-label="Корпусная мебель Versana">
+<div class="chead lt"><h2 class="lt">Мебель в деталях</h2><p>Проект Versana</p></div>
+<div class="cgrid">
+<div class="case case-a"><div class="bg"></div>
+<div class="mock" data-sp="18"><p class="mlab">Общий вид</p>
+<div class="shot"><div class="bar"><i></i><i></i><i></i></div>
+<img style="width:100%;vertical-align:top" alt="Две тёмные витрины по бокам светлой панели" width="1448" height="1086" decoding="async" loading="lazy" src="img/interior.png">
+
+</div></div>
+</div>
+<div class="case case-b"><div class="bg"><svg viewBox="0 0 1000 1618" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="500" cy="809" r="420"/><circle cx="500" cy="809" r="260"/><path d="M0 809H1000M500 0V1618M80 389L920 1229M920 389L80 1229"/></svg></div>
+<div class="mock" data-sp="30"><p class="mlab">Витрины и подсветка</p>
+<div class="shot"><div class="bar"><i></i><i></i><i></i></div>
+<img style="width:50%;vertical-align:top" alt="Примыкание витрины к потолку" width="1086" height="1448" decoding="async" loading="lazy" src="img/wardrobe.png"><img style="width:50%;vertical-align:top" alt="Подсветка полок и встроенные розетки" width="1086" height="1448" decoding="async" loading="lazy" src="img/kitchen.png">
+
+
+
+
+</div></div>
+</div>
+</div>
+<p class="cnote mono">Тонированное стекло, золотистый профиль и встроенная подсветка полок.</p>
+</section>
+
+<section class="bench wrap" id="bench">
+<div class="bhead"><h2 class="h2">Условия<br>заказа</h2><p class="lt">До начала работ согласуем с вами проект, стоимость и дату установки.</p></div>
+<div class="mrow"><h3>Стоимость</h3><p>Рассчитываем цену по размерам, материалам и наполнению мебели.</p><span class="mono">До заказа</span></div>
+<div class="mrow"><h3>Сроки</h3><p>Указываем в договоре, когда изготовим и установим мебель.</p><span class="mono">По договору</span></div>
+<div class="mrow"><h3>Гарантия</h3><p>Обслуживаем мебель и после окончания гарантии.</p><span class="mono">До 5 лет</span></div>
+<p class="bnote mono">Уточнить условия для вашего проекта можно по телефону <a href="tel:+79036054242">+7 (903) 605-42-42</a>.</p>
+</section>
+
+<section class="road wrap" id="roadmap">
+<h2 class="h2">В подарок</h2>
+<div class="labs">
+<div class="lab"><div class="k"><span class="rn">I</span><span class="mono">Бесплатно</span></div><h3>Замер</h3><p>Снимем размеры и отметим расположение розеток и коммуникаций.</p></div>
+<div class="lab"><div class="k"><span class="rn">II</span><span class="mono">Бесплатно</span></div><h3>Дизайн-проект</h3><p>Покажем, как мебель впишется в вашу комнату.</p></div>
+<div class="lab"><div class="k"><span class="rn">III</span><span class="mono">Бесплатно</span></div><h3>Расчёт цены</h3><p>Посчитаем, сколько будет стоить выбранная комплектация.</p></div>
+</div>
+</section>
+
+<section class="know wrap"><a href="https://vk.ru/app5619682_-167541208#719040">Записаться на замер</a></section>
+</main>
+
+<footer class="dark foot wrap" id="contact">
+<div class="ftop">
+<h2>Обсудим проект?<br><a href="tel:+79036054242" style="text-decoration:none;white-space:nowrap;font-size:.85em">+7 (903) 605-42-42</a></h2>
+<nav class="fl" aria-label="Навигация в подвале"><a class="hl" href="#top">Главная</a><a class="hl" href="#elements">Мебель</a><a class="hl" href="#method">Этапы</a><a class="hl" href="#bench">Условия</a><a class="hl" href="#roadmap">В подарок</a></nav>
+<div class="fl2"><span><a href="https://vk.ru/versana_nn">ВКонтакте ↗</a></span><span>© 2026 Versana</span></div>
+<div class="fform"><label>Сообщения ВКонтакте</label><a class="fin" style="text-decoration:none;align-items:center;justify-content:space-between;padding:14px 0" href="https://vk.me/versana_nn">Написать Versana <span>→</span></a><p class="fmsg"></p></div>
+</div>
+<div class="fword fit" id="fword" aria-hidden="true"><span class="wl"><span class="ch">v</span><span class="ch">e</span><span class="ch">r</span><span class="ch">s</span><span class="ch">a</span><span class="ch">n</span><span class="ch">a</span></span></div>
+<div class="legal"><span>Versana · Корпусная мебель на заказ</span><span>Нижний Новгород, ул. Совхозная, д. 11, 2 этаж</span></div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+{
+const D = document, H = D.documentElement, $ = s => D.querySelector(s), $$ = s => [...D.querySelectorAll(s)];
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const motion = !reduce && !!(window.gsap && window.ScrollTrigger);
+if (motion) H.classList.add('motion'); else H.classList.remove('pre-on');
+const TAU = Math.PI * 2;
+
+/* giant wordmarks fill the width */
+const heroEl = $('#top'), hcap = $('.hfoot');
+const fit = () => { for (const h of $$('.fit')) { const w = h.querySelector('.wl'); h.style.fontSize = '100px'; const ww = w.getBoundingClientRect().width; if (!(ww > 0)) continue; let f = 100 * h.clientWidth / ww * .99; if (h.id === 'word') { const cs = getComputedStyle(heroEl), room = innerHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - hcap.offsetHeight - 26; f = Math.min(f, Math.max(room, 120) / .8); } h.style.fontSize = f + 'px'; } };
+fit();
+
+/* ---------- the living figure: four forms, one line of ink ---------- */
+const N = 4200;
+const norm = a => { let x = 0, y = 0, z = 0; for (let i = 0; i < N; i++) { x += a[i * 3]; y += a[i * 3 + 1]; z += a[i * 3 + 2]; } x /= N; y /= N; z /= N; let m = 0; for (let i = 0; i < N; i++) { a[i * 3] -= x; a[i * 3 + 1] -= y; a[i * 3 + 2] -= z; m = Math.max(m, Math.hypot(a[i * 3], a[i * 3 + 1], a[i * 3 + 2])); } for (let i = 0; i < N * 3; i++) a[i] /= m; return a; };
+const mk = f => { const a = new Float32Array(N * 3); for (let i = 0; i < N; i++) { const p = f(i / (N - 1)); a[i * 3] = p[0]; a[i * 3 + 1] = p[1]; a[i * 3 + 2] = p[2]; } return norm(a); };
+const core = u => { const r = Math.cos(3 * u) + 2.2; return [r * Math.cos(2 * u), r * Math.sin(2 * u), -Math.sin(3 * u)]; };
+const knot = mk(s => { const t = s * TAU, a = core(t), b = core(t + 1e-4); let T = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], l = Math.hypot(...T); T = T.map(v => v / l); let Nn = [-T[1], T[0], 0]; l = Math.hypot(...Nn); Nn = Nn.map(v => v / l); const B = [T[1] * Nn[2] - T[2] * Nn[1], T[2] * Nn[0] - T[0] * Nn[2], T[0] * Nn[1] - T[1] * Nn[0]], w = t * 170, c = .32 * Math.cos(w), d = .32 * Math.sin(w); return [a[0] + Nn[0] * c + B[0] * d, a[1] + Nn[1] * c + B[1] * d, a[2] + Nn[2] * c + B[2] * d]; });
+const lorenz = (() => { let x = .1, y = 0, z = 0; const dt = .005, st = () => { const dx = 10 * (y - x), dy = x * (28 - z) - y, dz = x * y - 8 / 3 * z; x += dx * dt; y += dy * dt; z += dz * dt; }; for (let i = 0; i < 800; i++) st(); const a = new Float32Array(N * 3); for (let i = 0; i < N; i++) { st(); st(); st(); a[i * 3] = x; a[i * 3 + 1] = -z; a[i * 3 + 2] = y; } return norm(a); })();
+const mobius = mk(s => { const u = s * TAU, v = .6 * Math.sin(s * TAU * 90), w = 1 + v * Math.cos(u / 2); return [w * Math.cos(u), v * Math.sin(u / 2), w * Math.sin(u)]; });
+const sphere = mk(s => { const ph = Math.acos(1 - 2 * s), th = s * TAU * 38; return [Math.sin(ph) * Math.cos(th), Math.cos(ph), Math.sin(ph) * Math.sin(th)]; });
+const shapes = [knot, lorenz, mobius, sphere];
+const names = ['Лист I · трилистник (2, 3)', 'Лист II · аттрактор Лоренца, σ 10 · ρ 28 · β 8/3', 'Лист III · лента Мёбиуса', 'Лист IV · сферическая спираль, 38 витков'];
+const S = { g: motion ? 0 : 1, m: 0, mx: 0, my: 0, tx: 0, ty: 0, on: true, idx: -1 };
+const cv = $('#morph'), cx = cv.getContext('2d'), buf = new Float32Array(N * 3);
+let W = 0, Hh = 0, dpr = 1, frame = 0;
+const size = () => { dpr = Math.min(devicePixelRatio || 1, 2); W = cv.clientWidth; Hh = cv.clientHeight; cv.width = Math.round(W * dpr); cv.height = Math.round(Hh * dpr); };
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const blend = m => { const i = Math.min(Math.floor(m), 2), f = m - i, A = shapes[i], B = shapes[i + 1]; for (let k = 0; k < N; k++) { let q = f * 1.5 - k / N * .5; q = ease(q < 0 ? 0 : q > 1 ? 1 : q); const j = k * 3; buf[j] = A[j] + (B[j] - A[j]) * q; buf[j + 1] = A[j + 1] + (B[j + 1] - A[j + 1]) * q; buf[j + 2] = A[j + 2] + (B[j + 2] - A[j + 2]) * q; } };
+const hudN = $('#hudName'), hudT = $('#hudT'), hudP = $('#hudP'), dots = $$('.hud .br b');
+const t0 = performance.now();
+const draw = now => {
+  if (!W) size();
+  const t = reduce ? 0 : (now - t0) / 1000, small = W < 800;
+  S.mx += (S.tx - S.mx) * .05; S.my += (S.ty - S.my) * .05;
+  blend(S.m);
+  const ay = t * .16 + S.mx * .9, ax = .42 + S.my * .3, ca = Math.cos(ay), sa = Math.sin(ay), cb = Math.cos(ax), sb = Math.sin(ax), F = 3.4;
+  const px = motion ? W * (small ? .5 : .5 + .14 * S.g) : W * .5, py = motion ? Hh * (small ? .4 : .5) : Hh * .3;
+  const R = Math.min(W, Hh) * (motion ? (small ? .32 : .36) * (.82 + .18 * S.g) : .24);
+  cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.clearRect(0, 0, W, Hh);
+  cx.lineWidth = 1; cx.strokeStyle = 'rgba(20,20,18,.13)'; cx.beginPath();
+  cx.arc(px, py, R * 1.2, 0, TAU); cx.moveTo(px - R * 1.42, py); cx.lineTo(px + R * 1.42, py); cx.moveTo(px, py - R * 1.42); cx.lineTo(px, py + R * 1.42);
+  for (let k = 0; k < 72; k++) { const a = k / 72 * TAU + ay * .25, r2 = R * (k % 6 ? 1.23 : 1.28); cx.moveTo(px + Math.cos(a) * R * 1.2, py + Math.sin(a) * R * 1.2); cx.lineTo(px + Math.cos(a) * r2, py + Math.sin(a) * r2); }
+  cx.stroke();
+  cx.lineWidth = small ? .8 : 1; cx.lineJoin = 'round';
+  for (let s = 0; s < N - 1; s += 120) {
+    const e = Math.min(N, s + 121); let zs = 0; cx.beginPath();
+    for (let k = s; k < e; k++) { const j = k * 3, x = buf[j], y = buf[j + 1], z = buf[j + 2], x1 = x * ca + z * sa, z1 = -x * sa + z * ca, y1 = y * cb - z1 * sb, z2 = y * sb + z1 * cb, p = F / (F + z2), X = px + x1 * R * p, Y = py + y1 * R * p; zs += z2; k === s ? cx.moveTo(X, Y) : cx.lineTo(X, Y); }
+    cx.strokeStyle = 'rgba(20,20,18,' + (.2 + .58 * (1 - (zs / (e - s) + 1) / 2)).toFixed(3) + ')'; cx.stroke();
+  }
+  if (frame++ % 6 === 0) { hudT.textContent = (((ay % TAU) + TAU) % TAU).toFixed(2); hudP.textContent = ax.toFixed(2); const i = Math.min(3, Math.floor(S.m + .5)); if (i !== S.idx) { S.idx = i; hudN.textContent = names[i]; dots.forEach((d, k) => d.classList.toggle('on', k === i)); } }
+};
+const loop = now => { if (S.on) draw(now); requestAnimationFrame(loop); };
+new ResizeObserver(size).observe(cv);
+new IntersectionObserver(es => { S.on = es[0].isIntersecting; }).observe($('#stage'));
+addEventListener('pointermove', e => { S.tx = e.clientX / innerWidth - .5; S.ty = e.clientY / innerHeight - .5; }, { passive: true });
+requestAnimationFrame(loop);
+
+/* ---------- printed plates ---------- */
+let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const lor2 = (() => { let x = .1, y = 0, z = 0; const p = []; for (let i = 0; i < 9000; i++) { const dt = .006, dx = 10 * (y - x), dy = x * (28 - z) - y, dz = x * y - 8 / 3 * z; x += dx * dt; y += dy * dt; z += dz * dt; p.push([x, z]); } return p; })();
+const seeds = Array.from({ length: 260 }, () => [rnd(), rnd()]);
+const painters = {
+  guilloche(c, w, h, col) { const R = 5, r = 3, d = 4.4, s = Math.min(w, h) * .34 / (R - r + d), X0 = w / 2, Y0 = h / 2; c.strokeStyle = col; c.lineWidth = .7; c.globalAlpha = .55; for (let k = 0; k < 7; k++) { const a = k * TAU / 7, ca = Math.cos(a), sa = Math.sin(a); c.beginPath(); for (let i = 0; i <= 900; i++) { const t = i / 900 * Math.PI * 6, x = (R - r) * Math.cos(t) + d * Math.cos((R - r) / r * t), y = (R - r) * Math.sin(t) - d * Math.sin((R - r) / r * t), X = X0 + s * (x * ca - y * sa), Y = Y0 + s * (x * sa + y * ca); i ? c.lineTo(X, Y) : c.moveTo(X, Y); } c.stroke(); } },
+  lorenz(c, w, h, col) { const s = Math.min(w, h) / 64, X0 = w / 2, Y0 = h / 2 + 24 * s; c.strokeStyle = col; c.lineWidth = .6; c.globalAlpha = .7; c.beginPath(); lor2.forEach((p, i) => { const X = X0 + p[0] * s, Y = Y0 - p[1] * s * .9; i ? c.lineTo(X, Y) : c.moveTo(X, Y); }); c.stroke(); },
+  waves(c, w, h, col, t) { const m = Math.min(w, h), gap = m / 46, ph = (t / 900) % 1; c.strokeStyle = col; c.lineWidth = .8; c.globalAlpha = .5; c.save(); c.beginPath(); c.rect(w * .06, h * .12, w * .88, h * .76); c.clip(); for (const [x, y] of [[w * .5, h * .5 - m * .09], [w * .5, h * .5 + m * .09]]) for (let k = 0; k < 70; k++) { c.beginPath(); c.arc(x, y, (k + ph) * gap, 0, TAU); c.stroke(); } c.restore(); },
+  flow(c, w, h, col) { c.strokeStyle = col; c.lineWidth = .7; c.globalAlpha = .6; const x0 = w * .06, y0 = h * .12, ww = w * .88, hh = h * .76; for (const [u0, v0] of seeds) { let u = u0, v = v0; c.beginPath(); c.moveTo(x0 + u * ww, y0 + v * hh); for (let i = 0; i < 70; i++) { const a = 1.7 * Math.sin(3 * u + 1.4 * v) + 1.1 * Math.cos(4 * v - 2 * u); u += Math.cos(a) * .006; v += Math.sin(a) * .006; if (u < 0 || u > 1 || v < 0 || v > 1) break; c.lineTo(x0 + u * ww, y0 + v * hh); } c.stroke(); } }
+};
+const plates = $$('canvas[data-plate]').map(el => ({ el, k: el.dataset.plate, col: el.dataset.ink, vis: false }));
+const paint = (p, t) => { const r = Math.min(devicePixelRatio || 1, 2), w = p.el.clientWidth, h = p.el.clientHeight; if (!w) return; if (p.el.width !== Math.round(w * r)) { p.el.width = Math.round(w * r); p.el.height = Math.round(h * r); } const c = p.el.getContext('2d'); c.setTransform(r, 0, 0, r, 0, 0); c.clearRect(0, 0, w, h); painters[p.k](c, w, h, p.col, t || 0); };
+const pro = new ResizeObserver(() => plates.forEach(p => paint(p, performance.now()))); plates.forEach(p => pro.observe(p.el));
+const pio = new IntersectionObserver(es => es.forEach(e => { const p = plates.find(q => q.el === e.target); p.vis = e.isIntersecting; })); plates.forEach(p => pio.observe(p.el));
+const waveLoop = now => { if (!reduce) plates.forEach(p => { if (p.vis && p.k === 'waves') paint(p, now); }); requestAnimationFrame(waveLoop); };
+requestAnimationFrame(waveLoop);
+
+/* ---------- circle of mastery ---------- */
+const NS = 'http://www.w3.org/2000/svg', pt = (deg, r) => [220 + r * Math.cos(deg * Math.PI / 180), 220 + r * Math.sin(deg * Math.PI / 180)];
+['I', 'II', 'III', 'IV'].forEach((n, i) => { const [x, y] = pt(i * 90 - 90, 150), [lx, ly] = pt(i * 90 - 90, 192); const d = D.createElementNS(NS, 'circle'); d.setAttribute('cx', x); d.setAttribute('cy', y); d.setAttribute('r', 5); d.setAttribute('style', 'fill:currentColor;stroke:none'); $('#stations').appendChild(d); const tx = D.createElementNS(NS, 'text'); tx.setAttribute('x', lx); tx.setAttribute('y', ly + 8); tx.setAttribute('text-anchor', 'middle'); tx.setAttribute('font-family', 'GFS Didot, Georgia, serif'); tx.setAttribute('font-size', '24'); tx.setAttribute('fill', 'currentColor'); tx.textContent = n; $('#stations').appendChild(tx); });
+const steps = $$('.step'), tok = $('#tok'), arc = $('#arc'); let target = 0, cur = 0, spinFrame = 0;
+const nav = $('#nav'), hero = $('#top'), navLinks = $$('.links a'), marks = ['#top', '#elements', '#method', '#bench', '#contact'].map(id => $(id));
+const onScroll = () => {
+  nav.classList.toggle('past', scrollY > hero.offsetHeight - 90);
+  let on = 0; marks.forEach((m, i) => { if (m.getBoundingClientRect().top <= innerHeight * .4) on = i; }); navLinks.forEach((a, i) => a.classList.toggle('on', i === on));
+  const mid = innerHeight * .55; let best = 0, bd = 1e9;
+  steps.forEach((s, i) => { const r = s.getBoundingClientRect(), dd = Math.abs(r.top + 40 - mid); if (dd < bd) { bd = dd; best = i; } });
+  steps.forEach((s, i) => s.classList.toggle('on', i === best)); target = best * 90;
+  if (!spinFrame && target !== cur) spinFrame = requestAnimationFrame(spin);
+};
+const spin = () => {
+  cur += (target - cur) * (reduce ? 1 : .07);
+  if (Math.abs(target - cur) < .0001) cur = target;
+  const [x, y] = pt(cur - 90, 150); tok.setAttribute('cx', x.toFixed(2)); tok.setAttribute('cy', y.toFixed(2)); arc.setAttribute('d', cur > .5 ? 'M220 70A150 150 0 ' + (cur > 180 ? 1 : 0) + ' 1 ' + x.toFixed(2) + ' ' + y.toFixed(2) : '');
+  spinFrame = cur === target ? 0 : requestAnimationFrame(spin);
+};
+spinFrame = requestAnimationFrame(spin);
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+/* ---------- form: a concept, it sends nothing ---------- */
+
+/* ---------- motion ---------- */
+if (motion) {
+  gsap.registerPlugin(ScrollTrigger);
+  let lenis = null;
+  if (window.Lenis && location.hash !== '#preview') { lenis = new Lenis({ lerp: .085, smoothWheel: true }); lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0); }
+  $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const id = a.getAttribute('href'), el = id === '#top' ? 0 : $(id); if (lenis && el !== null) { e.preventDefault(); lenis.scrollTo(el, { duration: 1.8 }); } }));
+
+  /* cursor */
+  const cu = $('#cur'); let cxp = innerWidth / 2, cyp = innerHeight / 2, tx = cxp, ty = cyp;
+  addEventListener('pointermove', e => { tx = e.clientX; ty = e.clientY; }, { passive: true });
+  gsap.ticker.add(() => { cxp += (tx - cxp) * .18; cyp += (ty - cyp) * .18; cu.style.transform = 'translate(' + cxp.toFixed(1) + 'px,' + cyp.toFixed(1) + 'px)'; });
+  $$('a,button,input').forEach(el => { el.addEventListener('pointerenter', () => cu.classList.add('big')); el.addEventListener('pointerleave', () => cu.classList.remove('big')); });
+
+  /* intro */
+  const intro = () => {
+    gsap.from('#word .ch', { yPercent: 118, duration: 1.5, ease: 'expo.out', stagger: .07 });
+    gsap.from('.hfoot > *', { y: 40, autoAlpha: 0, duration: 1.2, ease: 'power3.out', stagger: .1, delay: .45 });
+    gsap.fromTo('.constr .dl', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 2.6, ease: 'power2.inOut', stagger: .14, delay: .2 });
+  };
+  if (H.classList.contains('pre-on')) {
+    lenis && lenis.stop();
+    const o = { v: 0 }, pn = $('#pn'), pb = $('#pbar');
+    gsap.to(o, { v: 100, duration: 1.6, ease: 'power2.inOut', onUpdate: () => { pn.textContent = Math.round(o.v); pb.style.width = o.v + '%'; }, onComplete: () => {
+      gsap.to('#pre', { yPercent: -100, duration: 1.1, ease: 'expo.inOut', onComplete: () => { H.classList.remove('pre-on'); gsap.set('#pre', { clearProps: 'all' }); lenis && lenis.start(); } });
+      gsap.delayedCall(.35, intro);
+    } });
+  } else if (location.hash !== '#preview') intro();
+
+  /* hero depth: construction and word drift apart under the pointer */
+  const qx = gsap.quickTo('.constr', 'x', { duration: 1.4, ease: 'power3' }), qy = gsap.quickTo('.constr', 'y', { duration: 1.4, ease: 'power3' }), wx = gsap.quickTo('#word .wl', 'x', { duration: 1.6, ease: 'power3' });
+  addEventListener('pointermove', e => { if (scrollY > innerHeight) return; const mx = e.clientX / innerWidth - .5, my = e.clientY / innerHeight - .5; qx(-mx * 46); qy(-my * 30); wx(mx * 20); }, { passive: true });
+
+  /* hero drifts away */
+  gsap.to('#word', { yPercent: -30, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
+  gsap.to('.constr', { scale: 1.25, opacity: 0, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
+
+  /* the reel: a window that opens, then a figure that changes its nature */
+  const pnls = $$('.pnl');
+  gsap.set('#frame', { clipPath: innerWidth < 800 ? 'inset(15% 6% 15% 6% round 12px)' : 'inset(17% 21% 17% 21% round 16px)' });
+  const tl = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '#stage', start: 'top top', end: () => '+=' + innerHeight * 6, pin: true, scrub: 1, invalidateOnRefresh: true } });
+  tl.to('#frame', { clipPath: 'inset(0% 0% 0% 0% round 0px)', ease: 'power2.inOut', duration: 1 }, 0)
+    .to(S, { g: 1, duration: 1, ease: 'power2.inOut' }, 0)
+    .to('#rtitle', { scale: 1.6, autoAlpha: 0, duration: .65, ease: 'power1.in' }, .3);
+  const at = [1, 2.6, 4.2, 5.8];
+  pnls.forEach((p, i) => {
+    tl.fromTo(p, { autoAlpha: 0, y: 70 }, { autoAlpha: 1, y: 0, duration: .4, ease: 'power3.out' }, at[i]);
+    if (i < 3) { tl.to(p, { autoAlpha: 0, y: -70, duration: .35, ease: 'power2.in' }, at[i] + 1); tl.to(S, { m: i + 1, duration: .9, ease: 'power2.inOut' }, at[i] + 1); }
+  });
+  tl.to({}, { duration: .6 });
+
+  /* statement: words light up as you read */
+  const split = el => { for (const n of [...el.childNodes]) { if (n.nodeType === 3) { const f = D.createDocumentFragment(); n.textContent.split(/(\s+)/).forEach(w => { if (!w) return; if (/^\s+$/.test(w)) f.appendChild(D.createTextNode(w)); else { const s = D.createElement('span'); s.className = 'w'; s.textContent = w; f.appendChild(s); } }); n.replaceWith(f); } else if (n.nodeType === 1) split(n); } };
+  split($('#big'));
+  gsap.fromTo('#big .w', { opacity: .14 }, { opacity: 1, stagger: .1, ease: 'none', scrollTrigger: { trigger: '#big', start: 'top 80%', end: 'bottom 42%', scrub: true } });
+
+  /* headings rise word by word out of a mask; everything else slides in */
+  const mask = el => { const ws = []; const walk = n => { for (const c of [...n.childNodes]) { if (c.nodeType === 3) { const f = D.createDocumentFragment(); c.textContent.split(/(\s+)/).forEach(w => { if (!w) return; if (/^\s+$/.test(w)) { f.appendChild(D.createTextNode(' ')); return; } const o = D.createElement('span'), i = D.createElement('span'); o.className = 'wm'; i.className = 'wi'; i.textContent = w; o.appendChild(i); f.appendChild(o); ws.push(i); }); c.replaceWith(f); } else if (c.nodeType === 1) walk(c); } }; walk(el); return ws; };
+  $$('.prow h3, .mtitle, .h2, .ftop h2').forEach(el => gsap.from(mask(el), { yPercent: 115, rotate: 3, duration: 1.3, ease: 'expo.out', stagger: .045, scrollTrigger: { trigger: el, start: 'top 88%', once: true } }));
+  $$('.srow, .prow p, .ghead, .chead, .bhead p, .mrow, .lab, .mlead, .know a, .fl, .fl2, .fform, .cnote, .bnote').forEach(el => gsap.from(el, { y: 60, autoAlpha: 0, duration: 1.2, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 90%', once: true } }));
+
+  /* collage of plates */
+  $$('.print').forEach((p, i) => gsap.fromTo(p, { yPercent: [34, 70, 20][i] }, { yPercent: [-34, -70, -20][i], ease: 'none', scrollTrigger: { trigger: '.collage', start: 'top bottom', end: 'bottom top', scrub: true } }));
+
+  /* marquee that speeds up with your scroll */
+  const mq = gsap.to('#mtrack', { xPercent: -50, duration: 46, ease: 'none', repeat: -1 }); let boost = 0;
+  ScrollTrigger.create({ trigger: '.marq', start: 'top bottom', end: 'bottom top', onUpdate: s => { boost = Math.min(Math.abs(s.getVelocity()) / 260, 7); } });
+  gsap.ticker.add(() => { boost *= .93; mq.timeScale(1 + boost); });
+
+  /* horizontal track and case panels, on wide screens */
+  const mm = gsap.matchMedia();
+  mm.add('(min-width: 801px)', () => {
+    const g = $('#glance'), tr = $('#track'); g.classList.add('pinx');
+    const dist = () => tr.scrollWidth - g.clientWidth;
+    const tw = gsap.to(tr, { x: () => -dist(), ease: 'none', scrollTrigger: { trigger: g, start: 'top top', end: () => '+=' + dist(), pin: true, scrub: 1, invalidateOnRefresh: true } });
+    $$('#track .card').forEach(c => gsap.from(c.querySelectorAll('.t span'), { y: 50, autoAlpha: 0, stagger: .08, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: c, containerAnimation: tw, start: 'left 88%', once: true } }));
+    $$('.case').forEach(c => { const m = c.querySelector('.mock'), sp = +m.dataset.sp; gsap.fromTo(m, { yPercent: sp }, { yPercent: -sp, ease: 'none', scrollTrigger: { trigger: c, start: 'top bottom', end: 'bottom top', scrub: true } }); gsap.fromTo(c.querySelector('.bg'), { scale: 1.2 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: c, start: 'top bottom', end: 'bottom top', scrub: true } }); });
+    return () => g.classList.remove('pinx');
+  });
+
+  /* footer wordmark rises */
+  gsap.from('#fword .ch', { yPercent: 118, duration: 1.4, ease: 'expo.out', stagger: .07, scrollTrigger: { trigger: '#fword', start: 'top 98%' } });
+
+  const refit = () => { fit(); ScrollTrigger.refresh(); };
+  D.fonts && D.fonts.ready.then(refit);
+  let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(fit, 150); });
+} else {
+  D.fonts && D.fonts.ready.then(fit);
+  addEventListener('resize', fit);
+}
+}
+</script>
+</body>
+</html>
